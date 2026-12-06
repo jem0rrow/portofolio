@@ -471,7 +471,6 @@ function App() {
               </a>
 
             </div>
-            <p className="social-footnote">Ganti username dan alamat email dengan akun aktif milikmu.</p>
           </motion.div>
         </section>
 
